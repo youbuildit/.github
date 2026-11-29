@@ -1,16 +1,18 @@
 # You Build It · GitHub profile
 
-The organization profile lives in [profile/README.md](profile/README.md).
-It uses the original organization logo beside a vertically centered name,
-a branded banner with technology logos and a pixel-art scene, and links to available public resources.
+The public organization profile is [profile/README.md](profile/README.md).
 
-## Brand assets
+This repository contains the **the engineering workbench** brand system: a repository-informed preview, an unchanged organization avatar, original illustration, and an editable nine-panel identity overview.
 
-- [Original avatar](assets/brand/avatar.png)
+![You Build It brand overview](assets/brand/brand-overview.png)
+
+## Brand kit
+
+- [Brand guide, evidence, usage, and provenance](assets/brand/README.md)
 - [Social preview](assets/brand/social-preview.png) — 1200 × 630 PNG
-- [Outlined SVG](assets/brand/social-preview.svg)
+- [Overview](assets/brand/brand-overview.png) — 1600 × 1120 PNG
 - [Palette and copy](assets/brand/tokens.json)
-- [Sources and font license](assets/brand/README.md)
+- [Editable build source](assets/brand/build.py)
 
 ## Check and rebuild
 
@@ -22,13 +24,11 @@ python3 -m venv .venv
 ```
 
 The export step requires `rsvg-convert` from librsvg. Edit the tokens and run
-`.venv/bin/python assets/brand/build.py` to rebuild the SVG, PNG, and checksums.
+`.venv/bin/python assets/brand/build.py` to rebuild previews, overviews, and checksums.
 The validator uses only Python's standard library.
 
-CI and the native check verify asset integrity and local links; they do not
-check whether exports match edited sources. Before publication, run
-`.venv/bin/python assets/brand/build.py --check` separately with the render
-dependencies above, then verify the outgoing commit in isolation:
+CI and the native check verify asset integrity and local links. Before publication,
+run the render check above, then verify the outgoing commit in isolation:
 
 ```sh
 flox activate -- python3 scripts/check.py
@@ -37,3 +37,6 @@ bellows verify --repository youbuildit/.github --profile native \
 ```
 
 Retain the passing native receipt for the outgoing commit before pushing or merging.
+
+The committed social-preview PNG is also the upload asset for repository-level
+social preview settings; those settings are separate from the organization profile.

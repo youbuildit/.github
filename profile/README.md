@@ -1,14 +1,14 @@
 <h1 align="left">
-  <img src="../assets/brand/avatar.png" alt="" width="40" height="40" align="absmiddle">
+  <img src="https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/avatar.png" alt="" width="40" height="40" align="absmiddle">
   You Build It
 </h1>
 
-**Learn by building. Keep what you make.**
+**Less watching. More building.**
 
-[Explore the platform](https://github.com/youbuildit/youbuildit.dev) ·
+[Explore challenges](https://youbuildit.dev/challenges) ·
 [Share feedback](https://github.com/youbuildit/youbuildit-feedback/issues)
 
-![You Build It — Learn by building. Keep what you make. A green pixel-art workshop, with Next.js, React, TypeScript, and Tailwind CSS logos.](../assets/brand/social-preview.png)
+![You Build It — Less watching. More building. An exploded assembly of tool components sits on a forest-green engineering grid.](https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/social-preview.png)
 
 Become a better software engineer by building real applications. You Build It
 focuses on practical coding challenges: take a familiar tool, understand how it

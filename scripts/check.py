@@ -14,14 +14,18 @@ for name, digest in manifest.items():
     path = brand / name
     if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise SystemExit(f"Asset checksum differs: {name}")
-png = (brand / "social-preview.png").read_bytes()
-if png[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", png[16:24]) != (1200, 630):
-    raise SystemExit("Social preview must be a 1200 x 630 PNG.")
-if len(png) >= 1_000_000:
-    raise SystemExit("Social preview exceeds the 1 MB sharing budget.")
-svg = ElementTree.parse(brand / "social-preview.svg")
-if svg.find("{http://www.w3.org/2000/svg}title") is None:
-    raise SystemExit("Social SVG needs a title.")
+for name, dimensions in [("social-preview", (1200, 630)), ("brand-overview", (1600, 1120))]:
+    png = (brand / (name + ".png")).read_bytes()
+    if png[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", png[16:24]) != dimensions:
+        raise SystemExit(f"Incorrect dimensions for {name}: expected {dimensions}")
+    if name == "social-preview" and len(png) >= 1_000_000:
+        raise SystemExit("Social preview exceeds the 1 MB sharing budget.")
+    svg = ElementTree.parse(brand / (name + ".svg"))
+    title = svg.find("{http://www.w3.org/2000/svg}title")
+    if title is None or not title.text:
+        raise SystemExit(f"{name} SVG needs a title.")
+    if svg.findall(".//{http://www.w3.org/2000/svg}text"):
+        raise SystemExit(f"{name} SVG lettering must be outlined.")
 for path in ROOT.rglob("*.md"):
     content = path.read_text()
     links = re.findall(r"\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+[^)]*)?\)", content)
@@ -34,4 +38,4 @@ for path in ROOT.rglob("*.md"):
                 raise SystemExit(f"Missing local link in {path.relative_to(ROOT)}: {link}")
     if any(line.rstrip() != line for line in content.splitlines()):
         raise SystemExit(f"Trailing whitespace in {path.relative_to(ROOT)}")
-print(f"Validated {len(manifest)} assets, social dimensions, size, SVG title, and local links.")
+print(f"Validated {len(manifest)} assets, preview and overview dimensions, sharing size, SVG titles, outlined type, and local links.")
