@@ -24,7 +24,9 @@ if svg.find("{http://www.w3.org/2000/svg}title") is None:
     raise SystemExit("Social SVG needs a title.")
 for path in ROOT.rglob("*.md"):
     content = path.read_text()
-    links = re.findall(r"\]\(([^)]+)\)", content) + re.findall(r'src="([^"]+)"', content)
+    links = re.findall(r"\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+[^)]*)?\)", content)
+    links = [link[1:-1] if link.startswith("<") else link for link in links]
+    links += re.findall(r'src="([^\"]+)"', content)
     for link in links:
         if ":" not in link and not link.startswith("#"):
             target = path.parent / link.split("#")[0]

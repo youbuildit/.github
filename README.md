@@ -25,7 +25,10 @@ The export step requires `rsvg-convert` from librsvg. Edit the tokens and run
 `.venv/bin/python assets/brand/build.py` to rebuild the SVG, PNG, and checksums.
 The validator uses only Python's standard library.
 
-The pinned Flox environment runs the same checks in isolation before publication:
+CI and the native check verify asset integrity and local links; they do not
+check whether exports match edited sources. Before publication, run
+`.venv/bin/python assets/brand/build.py --check` separately with the render
+dependencies above, then verify the outgoing commit in isolation:
 
 ```sh
 flox activate -- python3 scripts/check.py

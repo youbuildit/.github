@@ -23,6 +23,7 @@ embedded unchanged in the composition. It is not an interface screenshot.
   and this organization’s palette. Original source: [source/hero.png](source/hero.png).
 - Layout and exact copy: [build.py](build.py) and [tokens.json](tokens.json).
 
-Keep the original logo proportions and the banner's 58 px minimum horizontal safe margin. Use
+Keep the original logo proportions and the text's 58 px left margin. The
+illustration may extend into the right gutter. Use
 [the PNG](social-preview.png) for sharing and [the SVG](social-preview.svg) for
 scalable use. No license is granted for third-party organization marks by this kit.
