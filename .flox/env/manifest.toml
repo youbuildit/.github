@@ -1,0 +1,7 @@
+schema-version = "1.17.0"
+
+[install]
+python3.pkg-path = "python3"
+
+[options]
+systems = ["aarch64-darwin", "x86_64-darwin", "aarch64-linux", "x86_64-linux"]
