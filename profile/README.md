@@ -8,7 +8,7 @@
 [Explore challenges](https://youbuildit.dev/challenges) ·
 [Share feedback](https://github.com/youbuildit/youbuildit-feedback/issues)
 
-![You Build It — Less watching. More building. An exploded assembly of tool components sits on a forest-green engineering grid.](https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/social-preview.png)
+![You Build It — Less watching. More building. Relevant technology logos accompany the repository-informed card.](https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/social-preview.png)
 
 Become a better software engineer by building real applications. You Build It
 focuses on practical coding challenges: take a familiar tool, understand how it

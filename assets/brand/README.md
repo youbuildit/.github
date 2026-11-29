@@ -4,7 +4,7 @@
 
 ## Idea and repository evidence
 
-**The engineering workbench.** The public platform teaches engineering through real applications. Its examples span command-line tools, web development, and systems. Exploded modules, registration marks, and a construction grid express learning how a tool fits together. Forest green and ivory connect to the platform palette; chartreuse highlights the act of assembly. The headline follows the public platform's existing “Less watching. More building.” direction.
+Build the real thing. The challenge repositories include command-line tools, data parsers, and networking projects. The social card uses project briefs and the platform’s “Less watching. More building.” promise.
 
 Reviewed on 2026-11-29: [Platform](https://github.com/youbuildit/youbuildit.dev), [examples](https://github.com/youbuildit/youbuildit-examples), and [feedback](https://github.com/youbuildit/youbuildit-feedback).
 
@@ -22,10 +22,10 @@ Keep the existing organization avatar unchanged, including its proportions and c
 
 | Role | Hex |
 | :--- | :--- |
-| background | `#12372C` |
-| foreground | `#F3F1DF` |
-| muted | `#C0D1BE` |
-| rule | `#234A3C` |
+| background | `#26754E` |
+| foreground | `#F5F7F2` |
+| muted | `#E0EDDF` |
+| rule | `#91B89F` |
 | primary | `#C8E776` |
 | surface | `#1B4435` |
 
@@ -43,7 +43,7 @@ Speak directly to the builder. Focus on understanding working software, choosing
 
 ## Visual direction
 
-Use the engineering workbench imagery. Keep one central idea, generous space, and fine detail that supports the subject. Avoid a shared template across the three organizations, pixel-art islands, generic AI gradients, stock dashboards, and unreadable fake interface text. Artwork is an original generated brand illustration; it is not a screenshot, architecture specification, or a measured product behavior.
+Build the real thing. The challenge repositories include command-line tools, data parsers, and networking projects. The social card uses project briefs and the platform’s “Less watching. More building.” promise. Keep the original logo and a clear typography hierarchy. The generated artwork retained in the overview is supplementary; the social preview is an authored SVG composition, not a product screenshot.
 
 ## Assets and provenance
 
@@ -72,3 +72,9 @@ python3 scripts/check.py
 Install `rsvg-convert` from librsvg for exports. Rendering uses the retained font and local sources; generation is not needed to rebuild. Keep the pinned fontTools version and compare exports with `--check` before publishing. The standard-library validator checks integrity and links; it does not replace the render check.
 
 The organization profile references the PNG through an absolute raw GitHub URL so it resolves from the organization landing page. Committing a PNG does not set GitHub's repository-level social-preview metadata: upload `social-preview.png` in the repository's Settings → General → Social preview when that separate sharing image is needed. GitHub may cache previously rendered images.
+
+The social preview includes a compact technology-logo strip drawn from the
+repository stack in `tokens.json`. Keep the original icon sources and licenses;
+the marks identify tooling and do not imply an endorsement.
+
+The social card uses a precise, outlined SVG layout: a typographic poster with real challenge categories. The overview embeds this same card.
