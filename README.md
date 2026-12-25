@@ -27,16 +27,18 @@ The export step requires `rsvg-convert` from librsvg. Edit the tokens and run
 `.venv/bin/python assets/brand/build.py` to rebuild previews, overviews, and checksums.
 The validator uses only Python's standard library.
 
-CI and the native check verify asset integrity and local links. Before publication,
+This repository uses no hosted CI. The merge check is the Bellows profile `local`
+in [.bellows.yml](.bellows.yml), which runs `scripts/check.py` through the Flox
+environment and verifies asset integrity and local links. Before publication,
 run the render check above, then verify the outgoing commit in isolation:
 
 ```sh
 flox activate -- python3 scripts/check.py
-bellows verify --repository youbuildit/.github --profile native \
+bellows verify --repository youbuildit/.github --profile local \
   --base origin/main --head HEAD --mode head
 ```
 
-Retain the passing native receipt for the outgoing commit before pushing or merging.
+Retain the passing receipt for the outgoing commit before pushing or merging.
 
 The committed social-preview PNG is also the upload asset for repository-level
 social preview settings; those settings are separate from the organization profile.

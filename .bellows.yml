@@ -2,7 +2,7 @@ version: 1
 secrets:
   mode: none
 profiles:
-  native:
+  local:
     executor: flox
     checks:
       assets:
