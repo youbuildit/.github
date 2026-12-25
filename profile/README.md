@@ -5,7 +5,7 @@
 
 **Less watching. More building.**
 
-[Explore challenges](https://youbuildit.dev/challenges) ·
+[Explore challenges](https://youbuildit.vercel.app/challenges) ·
 [Share feedback](https://github.com/youbuildit/youbuildit-feedback/issues)
 
 ![You Build It — Less watching. More building. Relevant technology logos accompany the repository-informed card.](https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/social-preview.png)
