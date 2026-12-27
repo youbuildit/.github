@@ -1,8 +1,8 @@
 {
   "avatar.png": "07b9036d597e61e34ce2c6ac514f0e726e240abd404c3561f5658700a50b711b",
-  "banner.webp": "57491a3ef222d52921d12987632e6fd7b9e2819db5af945694b5eec2491482a1",
+  "banner.webp": "e1c48606c5caa8aac0d0fed39972df53c4661907393ec13e225c17d33b744dc6",
   "banner.png": "b1a1a46fe3b8a94139c12c1550eca40b052c20e19fc26dc1b2c4353445f3487a",
-  "banner-phone.webp": "1e86b5fc3ce2711c816017ba4386139b75ab1cd71ef6f9b8d8d974f63ae7347e",
+  "banner-phone.webp": "e606b354d3b823d1e20e05d834d402b5d6cc41f21eebf7f0b8e22b514bf4deed",
   "banner-phone.png": "d03247d28dc8549f246a7dc510fc31165f6c17e1abea2c54ce362c8024acddf1",
   "social-preview.png": "83840ec567691c324a5a83f038a500c655362aa6182e3dd6e1bc5c35123d6c11",
   "brand-overview.svg": "7d830288da3c055ebae6e137d20a0faad3dc3730a3f210d6cae812340cdc40d9",
@@ -11,9 +11,9 @@
   "fonts/OFL.txt": "021caa749f89fecd7c2e40a50499de29e84d2bc19251659b47d499c2fbfffc17",
   "source/hero.png": "acba1402b772ed535ba385dadabc6d5921429673090cbdde15684bae1d395805",
   "source/prompt.txt": "b040500b92523faa323bb6b951295a58b6aa1eafb36beb47ec0a85586f70449f",
-  "source/draw.html": "6734a3b483cdb8fa0edc592ea03989118889ba35856cb794dc61ca9877f875b8",
+  "source/draw.html": "fe8aa2757bcbd7a2048ecc3a6d77a92ce1a1180430eb87729d143f8738e8cb0b",
   "source/scene.js": "512b4f197fe79744fe5b5fe29da6158b64747acc05ebb7d95eb12e70fd882344",
   "source/stills.mjs": "561836dcb3d7facd4e967dcef87135e45efe75fd55463df4cb06c9ddbb0c5892",
-  "source/render.mjs": "55d35a47ad82b6da2f78c5990c00a7c29476c88d18350070015897bc1b0084e0",
+  "source/render.mjs": "4cccbf20e69f0e9795f6f86c9cc989952f0077ee4a51a4e38807e08ccd597115",
   "tokens.json": "bcee16570bec287cbbcdecf599f41bd0f6880312056cabd761569195e431dfbf"
 }

@@ -27,6 +27,19 @@ def webp_size(data):
     return int.from_bytes(data[24:27], "little") + 1, int.from_bytes(data[27:30], "little") + 1
 
 
+def webp_pauses(data):
+    """Yield (size, blended) for each animation frame shown for half a second or longer."""
+    at = 12
+    while at < len(data):
+        length = int.from_bytes(data[at + 4 : at + 8], "little")
+        if data[at : at + 4] == b"ANMF":
+            # x, y, width less one, height less one and milliseconds in 24 bits each, then a flag byte whose bit 1 means "do not blend".
+            _, _, width, height, shown = (int.from_bytes(data[at + 8 + 3 * i : at + 11 + 3 * i], "little") for i in range(5))
+            if shown >= 500:
+                yield (width + 1, height + 1), not data[at + 23] & 2
+        at += 8 + length + length % 2
+
+
 for name, dimensions in [
     ("banner.png", (1692, 818)),
     ("banner.webp", (1692, 818)),
@@ -41,6 +54,10 @@ for name, dimensions in [
     # The overview is a repository page's picture; the others load for every visitor or shared link.
     if name != "brand-overview.png" and len(data) >= 1_000_000:
         raise SystemExit(f"{name} exceeds the 1 MB page and sharing budget.")
+    # A pause that is only a patch blended over earlier frames keeps faint leftovers of the names before it.
+    # The rest on "it." and the eight names make nine pauses.
+    if name.endswith(".webp") and list(webp_pauses(data)) != [(dimensions, False)] * 9:
+        raise SystemExit(f"{name} needs nine pauses, each a whole frame that replaces the last.")
 svg = ElementTree.parse(brand / "brand-overview.svg")
 title = svg.find("{http://www.w3.org/2000/svg}title")
 if title is None or not title.text:
