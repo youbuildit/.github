@@ -2,17 +2,20 @@
 
 The public organization profile is [profile/README.md](profile/README.md).
 
-This repository contains the **the engineering workbench** brand system: a repository-informed preview, an unchanged organization avatar, original illustration, and an editable nine-panel identity overview.
+This repository contains the **engineering workbench** brand system: the organization page's moving banner, a sharing image, an unchanged organization avatar, original illustration, and a nine-panel identity overview.
 
 ![You Build It brand overview](assets/brand/brand-overview.png)
 
 ## Brand kit
 
 - [Brand guide, evidence, usage, and provenance](assets/brand/README.md)
+- [Banner](assets/brand/banner.webp) and [still](assets/brand/banner.png) — 1692 × 818
+- [Phone banner](assets/brand/banner-phone.webp) and [still](assets/brand/banner-phone.png)
 - [Social preview](assets/brand/social-preview.png) — 1200 × 630 PNG
 - [Overview](assets/brand/brand-overview.png) — 1600 × 1120 PNG
 - [Palette and copy](assets/brand/tokens.json)
-- [Editable build source](assets/brand/build.py)
+- [Banner drawing source](assets/brand/source/draw.html)
+- [Overview build source](assets/brand/build.py)
 
 ## Check and rebuild
 
@@ -24,7 +27,8 @@ python3 -m venv .venv
 ```
 
 The export step requires `rsvg-convert` from librsvg. Edit the tokens and run
-`.venv/bin/python assets/brand/build.py` to rebuild previews, overviews, and checksums.
+`.venv/bin/python assets/brand/build.py` to rebuild the overview and checksums.
+The banners and social preview are [drawn separately](assets/brand/README.md#redraw-the-banner).
 The validator uses only Python's standard library.
 
 This repository uses no hosted CI. The merge check is the Bellows profile `local`
