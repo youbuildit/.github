@@ -82,6 +82,6 @@ python3 -m venv .venv
 python3 scripts/check.py
 ```
 
-Install `rsvg-convert` from librsvg for exports. Keep the pinned fontTools version and compare the overview with `--check` before publishing. The standard-library validator checks integrity, image sizes and weights, and links; it does not replace the render check.
+Install `rsvg-convert` from librsvg for exports. Keep the pinned fontTools version and compare the overview with `--check` before publishing. The standard-library validator checks integrity, image sizes and weights, that each pause in the moving banners is a whole frame, and links; it does not replace the render check.
 
 The organization profile references the banners through absolute raw GitHub URLs so they resolve from the organization landing page. Committing a PNG does not set GitHub's repository-level social-preview metadata: upload `social-preview.png` in the repository's Settings → General → Social preview when that separate sharing image is needed. GitHub may cache previously rendered images.

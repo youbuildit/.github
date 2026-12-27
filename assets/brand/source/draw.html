@@ -9,7 +9,8 @@ body{font-family:Geist,sans-serif;-webkit-font-smoothing:antialiased;font-kernin
 .id img{display:block}
 .big{font-weight:600;letter-spacing:-.055em;line-height:1;white-space:nowrap}
 .wheel{overflow:hidden;-webkit-mask-image:linear-gradient(transparent 4%,#000 30%,#000 70%,transparent 96%)}
-.wheel.under{-webkit-mask-image:linear-gradient(transparent 14px,#000 34px,#000 50%,transparent 98%)}
+/* The phone hides the name before: 22px clears the tails of its g and p, 34px keeps the current name whole. */
+.wheel.under{-webkit-mask-image:linear-gradient(transparent 22px,#000 34px,#000 50%,transparent 98%)}
 .wheel div{position:absolute;left:0;font-weight:600;letter-spacing:-.055em;line-height:1;white-space:nowrap}
 .say{font-weight:500;letter-spacing:-.025em;color:#c3cec4;white-space:nowrap}
 .cur{background:#a5d6b9;margin-left:3px}
