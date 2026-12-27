@@ -3,16 +3,32 @@
   You Build It
 </h1>
 
-**Less watching. More building.**
+<p>
+  <a href="https://youbuildit.vercel.app">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/banner-phone.png">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/banner-phone.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/banner.png">
+      <img src="https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/banner.webp" width="846" alt="You build it: Git, grep, SQLite, a shell, Docker, awk, ping and Redis. Less watching. More building.">
+    </picture>
+  </a>
+</p>
 
-[Explore challenges](https://youbuildit.vercel.app/challenges) ·
-[Share feedback](https://github.com/youbuildit/youbuildit-feedback/issues)
-
-![You Build It — Less watching. More building. Relevant technology logos accompany the repository-informed card.](https://raw.githubusercontent.com/youbuildit/.github/main/assets/brand/social-preview.png)
+<p>
+  <img src="https://img.shields.io/badge/Next.js%2016-site-A5D6B9?style=flat-square&labelColor=26754E&logo=nextdotjs&logoColor=A5D6B9" alt="Next.js 16 site">
+  <img src="https://img.shields.io/badge/React%2019-interface-A5D6B9?style=flat-square&labelColor=26754E&logo=react&logoColor=A5D6B9" alt="React 19 interface">
+  <img src="https://img.shields.io/badge/TypeScript-code-A5D6B9?style=flat-square&labelColor=26754E&logo=typescript&logoColor=A5D6B9" alt="TypeScript code">
+  <img src="https://img.shields.io/badge/JavaScript-starter-A5D6B9?style=flat-square&labelColor=26754E&logo=javascript&logoColor=A5D6B9" alt="JavaScript starter">
+  <img src="https://img.shields.io/badge/Python-starter-A5D6B9?style=flat-square&labelColor=26754E&logo=python&logoColor=A5D6B9" alt="Python starter">
+  <img src="https://img.shields.io/badge/Flox-dev%20env-A5D6B9?style=flat-square&labelColor=26754E" alt="Flox dev env">
+</p>
 
 Become a better software engineer by building real applications. You Build It
 focuses on practical coding challenges: take a familiar tool, understand how it
 works, and build your own version.
+
+[Explore challenges](https://youbuildit.vercel.app/challenges) ·
+[Share feedback](https://github.com/youbuildit/youbuildit-feedback/issues)
 
 ## Start building
 
